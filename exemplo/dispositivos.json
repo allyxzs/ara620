@@ -1,0 +1,26 @@
+{
+  "dispositivos": [
+    {"id": "caldeira-01", "nome": "Caldeira da oficina", "token": "iot-demo-caldeira-7f3a",
+     "sensores": [
+       {"nome": "temperatura", "tipo": "temperatura", "unidade": "°C", "min": 60, "max": 90,
+        "calibracao": {"deslocamento": 0.6, "escala": 1}},
+       {"nome": "pressao", "tipo": "pressao", "unidade": "kPa", "min": 100, "max": 250}
+     ]},
+    {"id": "estufa-02", "nome": "Estufa do quintal", "token": "iot-demo-estufa-91bc",
+     "sensores": [
+       {"nome": "temperatura", "tipo": "temperatura", "unidade": "°C", "min": 18, "max": 30},
+       {"nome": "umidade", "tipo": "umidade", "unidade": "%", "min": 40, "max": 80}
+     ]},
+    {"id": "aquario-03", "nome": "Aquário da sala", "token": "iot-demo-aquario-44d2",
+     "sensores": [
+       {"nome": "temperatura", "tipo": "temperatura", "unidade": "°C", "min": 22, "max": 27,
+        "calibracao": {"deslocamento": -0.3, "escala": 1}},
+       {"nome": "ph", "tipo": "ph", "unidade": "pH", "min": 6.5, "max": 7.5}
+     ]},
+    {"id": "rack-04", "nome": "Rack de servidores", "token": "iot-demo-rack-08e9",
+     "sensores": [
+       {"nome": "temperatura", "tipo": "temperatura", "unidade": "°C", "min": 18, "max": 27},
+       {"nome": "co2", "tipo": "co2", "unidade": "ppm", "min": 400, "max": 1000}
+     ]}
+  ]
+}
