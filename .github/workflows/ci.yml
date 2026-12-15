@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara620
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara620 demo
+          ./bin/ara620 grafico /tmp/ara620-grafico.svg
+          diff assets/grafico.svg /tmp/ara620-grafico.svg
+          ./bin/ara620 analisar exemplo/dispositivos.json exemplo/leituras.jsonl
+          ./bin/ara620 converter 82.4 C F
