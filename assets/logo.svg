@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#22282d" stroke="#10131a" stroke-width="4"/>
+  <circle cx="34" cy="34" r="7" fill="#8a7a5c"/><circle cx="206" cy="34" r="7" fill="#8a7a5c"/>
+  <circle cx="34" cy="206" r="7" fill="#8a7a5c"/><circle cx="206" cy="206" r="7" fill="#8a7a5c"/>
+  <circle cx="120" cy="112" r="74" fill="#f2ead2" stroke="#9a7838" stroke-width="10"/>
+  <path d="M 66 150 A 62 62 0 0 1 174 150" fill="none" stroke="#c9bfa4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 82 92 A 62 62 0 0 1 158 92" fill="none" stroke="#7fb069" stroke-width="9" stroke-linecap="round"/>
+  <line x1="120" y1="118" x2="158" y2="72" stroke="#a33b2e" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="120" cy="112" r="11" fill="#333a40" stroke="#9a7838" stroke-width="4"/>
+  <text x="120" y="162" text-anchor="middle" font-family="monospace" font-size="17" fill="#5a4a2a">620</text>
+  <text x="120" y="216" text-anchor="middle" font-family="Georgia,serif" font-size="19" letter-spacing="3" fill="#c9a45c">PONTE IoT</text>
+</svg>

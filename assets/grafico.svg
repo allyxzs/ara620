@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#1d2126"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#e8c877">ARA 620 · Ponte IoT — última leitura na faixa segura</text>
+<text x="40" y="74" font-family="monospace" font-size="13" fill="#9fb0bd">demo offline · 4 dispositivos · 8 sensores · verde ok · âmbar alerta · vermelho crítico</text>
+<text x="40" y="122.0" font-family="monospace" font-size="13" fill="#e6e1d3">caldeira-01/temperatura</text>
+<rect x="270.0" y="113.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="113.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="513.4" cy="118.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="122.0" font-family="monospace" font-size="13" fill="#e6e1d3">82.40 °C [ok]</text>
+<text x="40" y="162.0" font-family="monospace" font-size="13" fill="#e6e1d3">caldeira-01/pressao</text>
+<rect x="270.0" y="153.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="153.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="609.4" cy="158.0" r="8" fill="#d64545" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="162.0" font-family="monospace" font-size="13" fill="#e6e1d3">268.00 kPa [critico]</text>
+<text x="40" y="202.0" font-family="monospace" font-size="13" fill="#e6e1d3">estufa-02/temperatura</text>
+<rect x="270.0" y="193.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="193.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="492.9" cy="198.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="202.0" font-family="monospace" font-size="13" fill="#e6e1d3">26.00 °C [ok]</text>
+<text x="40" y="242.0" font-family="monospace" font-size="13" fill="#e6e1d3">estufa-02/umidade</text>
+<rect x="270.0" y="233.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="233.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="604.3" cy="238.0" r="8" fill="#e0a458" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="242.0" font-family="monospace" font-size="13" fill="#e6e1d3">84.00 % [alerta]</text>
+<text x="40" y="282.0" font-family="monospace" font-size="13" fill="#e6e1d3">aquario-03/temperatura</text>
+<rect x="270.0" y="273.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="273.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="475.7" cy="278.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="282.0" font-family="monospace" font-size="13" fill="#e6e1d3">25.00 °C [ok]</text>
+<text x="40" y="322.0" font-family="monospace" font-size="13" fill="#e6e1d3">aquario-03/ph</text>
+<rect x="270.0" y="313.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="313.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="450.0" cy="318.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="322.0" font-family="monospace" font-size="13" fill="#e6e1d3">7.00 pH [ok]</text>
+<text x="40" y="362.0" font-family="monospace" font-size="13" fill="#e6e1d3">rack-04/temperatura</text>
+<rect x="270.0" y="353.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="353.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="515.7" cy="358.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="362.0" font-family="monospace" font-size="13" fill="#e6e1d3">24.80 °C [ok]</text>
+<text x="40" y="402.0" font-family="monospace" font-size="13" fill="#e6e1d3">rack-04/co2</text>
+<rect x="270.0" y="393.0" width="360.0" height="10" rx="5" fill="#39424c"/>
+<rect x="321.4" y="393.0" width="257.1" height="10" rx="5" fill="#4c6b57"/>
+<circle cx="540.0" cy="398.0" r="8" fill="#7fb069" stroke="#14181d" stroke-width="2"/>
+<text x="648" y="402.0" font-family="monospace" font-size="13" fill="#e6e1d3">910.00 ppm [ok]</text>
+<text x="40" y="438" font-family="monospace" font-size="12" fill="#9fb0bd">gerado pelo próprio ARA 620 · comando grafico · sem rede</text>
+</svg>
